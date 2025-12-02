@@ -1,0 +1,21 @@
+# Không commit virtualenv
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE config
+.vscode/
+.idea/
+
+# File log / model nặng
+*.log
+*.pkl
+*.tflite
+*.onnx
+
+# Nếu có thư mục dataset cực nặng thì thêm:
+# data/
+# datasets/
