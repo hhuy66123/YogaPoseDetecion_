@@ -1,34 +1,43 @@
 # Yoga Pose Classification & Real-time Demo
 
-Dự án này xây dựng hệ thống **nhận dạng tư thế Yoga** từ camera theo thời gian thực, sử dụng:
+This project builds a **real-time Yoga Pose Recognition System** using camera input. It leverages machine learning and computer vision techniques to detect body landmarks and classify poses instantly.
 
-- **MediaPipe Pose** để trích xuất keypoints cơ thể
-- **Machine Learning (Logistic Regression)** để phân loại tư thế
-- Tích hợp demo realtime bằng **OpenCV**.
+**Core Technologies:**
+- **MediaPipe Pose**: For efficient body keypoint extraction.
+- **Machine Learning (Logistic Regression)**: For pose classification.
+- **OpenCV**: For real-time video processing and rendering.
 
-## Mục tiêu
+## 🎯 Objectives
 
-- Phân loại một số tư thế Yoga cơ bản từ hình ảnh/video:
-  - `Downdog`
-  - `Goddess`
+- **Classify 5 fundamental Yoga poses** from images or video streams:
+  - `Downdog` (Chó úp mặt)
+  - `Goddess` (Nữ thần)
   - `Plank`
-  - `Tree`
-  - `Warrior2`
-- Xây dựng pipeline đầy đủ:
-  1. Chuẩn hóa dữ liệu (keypoints)
-  2. Dùng mô hình đã train sẵn từ google colab
-  3. Demo dự đoán realtime từ webcam
+  - `Tree` (Cái cây)
+  - `Warrior2` (Chiến binh 2)
+
+- **Build a complete pipeline:**
+  1. **Data Normalization**: Pre-process body keypoints for consistency.
+  2. **Prediction**: Utilize a pre-trained model (trained on Google Colab).
+  3. **Real-time Inference**: Perform predictions on live webcam feed.
 
 ---
 
-## 🏗 Cấu trúc thư mục
+## 🏗 Project Structure
 
 ```bash
 .
-├── main.py                 # Script chạy demo realtime từ webcam
+├── main.py                 # Script to run real-time demo via webcam
 ├── models/
-│   ├── yoga_logreg_5class.pkl   # Model đã train
-│   └── yoga_scaler_5class.pkl   # StandardScaler tương ứng
-├── requirements.txt        # Danh sách thư viện Python cần cài
-└── README.md               # File mô tả dự án (file này)
-```
+│   ├── yoga_logreg_5class.pkl   # Pre-trained Logistic Regression model
+│   └── yoga_scaler_5class.pkl   # Corresponding StandardScaler
+├── requirements.txt        # List of Python dependencies
+└── README.md               # Project documentation
+
+🚀 **How to Run**
+1. Install dependencies: pip install -r requirements.txt
+2. Run the application: python main.py
+3. Result <img width="724" height="536" alt="image" src="https://github.com/user-attachments/assets/b44974a6-336d-4158-97a5-ec4ed950398b" />
+
+
+Developed by Group 5
