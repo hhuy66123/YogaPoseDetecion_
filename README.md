@@ -10,11 +10,11 @@ This project builds a **real-time Yoga Pose Recognition System** using camera in
 ## Objectives
 
 - **Classify 5 fundamental Yoga poses** from images or video streams:
-  - `Downdog` (Chó úp mặt)
-  - `Goddess` (Nữ thần)
+  - `Downdog` 
+  - `Goddess`
   - `Plank`
-  - `Tree` (Cái cây)
-  - `Warrior2` (Chiến binh 2)
+  - `Tree`
+  - `Warrior2`
 
 - **Build a complete pipeline:**
   1. **Data Normalization**: Pre-process body keypoints for consistency.
@@ -33,13 +33,11 @@ This project builds a **real-time Yoga Pose Recognition System** using camera in
 │   └── yoga_scaler_5class.pkl   # Corresponding StandardScaler
 ├── requirements.txt        # List of Python dependencies
 └── README.md               # Project documentation
-```bash
+
+```
 
 ## How to Run
 1. Install dependencies: pip install -r requirements.txt
 2. Run the application: python main.py
-3. Result:
- <img width="724" height="536" alt="image" src="https://github.com/user-attachments/assets/b44974a6-336d-4158-97a5-ec4ed950398b" />
-
 
 Developed by Group 5
